@@ -1,20 +1,20 @@
 {
-  "name": "flclient",
-  "package": "flclient",
-  "version": "1.0.0",
-  "title": "مكتبة flclient — مكتبة flclient للغة APL للغة APL",
-  "description": "مكتبة flclient للغة APL. كلمات عربية للغة APL تلف حزمة flclient.",
-  "entry": "flclient_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "flclient"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "flclient"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-flclient"
+ "name": "flclient",
+ "package": "flclient",
+ "version": "1.0.0",
+ "title": "مكتبة flclient للغة APL",
+ "description": "مكتبة flclient للغة APL. كلمات عربية للغة APL تلف حزمة flclient.",
+ "entry": "flclient_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "flclient"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "flclient"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-flclient"
 }
