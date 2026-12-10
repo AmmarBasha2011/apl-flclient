@@ -3,7 +3,7 @@
  "package": "flclient",
  "version": "1.0.0",
  "title": "مكتبة flclient للغة APL",
- "description": "مكتبة flclient للغة APL. كلمات عربية للغة APL تلف حزمة flclient.",
+ "description": "التعامل مع واجهة FitLayout بأسماء عربية: البادئات الافتراضية وتحليل قيم JSON.",
  "entry": "flclient_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
